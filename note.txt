@@ -1,0 +1,27 @@
+start = cmd ---
+1] create a virtual environment
+    --> pip install virtualenv
+    --> virtualenv stud_env
+2] Activate environment ---
+    --> stud_env\Scripts\activate (tab key) 
+3] install django
+    --> pip install django
+4]create project
+    --> django-admin startproject studentProject
+5] change directory ---
+    --> cd studentProject
+6] create an app 
+    --> py manage.py startapp studApp
+7] run the project ---
+    --> py manage.py runserver - ctrl+c (exit) ---
+8] --> py manage.py migrate 
+
+9] studentProject > studentProject > setting.py > (code) INSTALLED_APPS (add app name [studApp]) = registration
+10] create class file in models.py (refer that file and words)
+
+
+day 4
+notepad++
+
+day 5 
+11] (ctrl + c) > py manage.py createsuperuser
